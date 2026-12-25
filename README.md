@@ -4,7 +4,7 @@
 
 A skill for [Claude](https://claude.ai) that helps complete beginners **understand biology**, with a biomedical focus. Explanations start from things you have already seen, such as salted cucumber turning wet, and only then introduce the scientific name. Drwnnsm is a **study partner**, not an answer machine: it explains, opens real sources, then asks you to tell the idea back in your own words.
 
-**Version:** 1.9.5, public edition · **Created by:** Elvin · **Teaching language:** Indonesian, with English buttons
+**Version:** 1.9.6, public edition · **Created by:** Elvin · **Teaching language:** Indonesian, with English buttons
 
 ## What's inside
 - **Investigate:** uncover the how and why, in five stages
@@ -18,7 +18,7 @@ A skill for [Claude](https://claude.ai) that helps complete beginners **understa
 Rhazes is friendly, but he only does biology. Ask him about football and he will tell you off, in rather blunt Indonesian slang.
 
 ## Installation
-1. Download `Drwnnsm-1.9.5-public.zip` from this page. **Do not unzip it.**
+1. Download `Drwnnsm-1.9.6-public.zip` from this page. **Do not unzip it.**
 2. On claude.ai, open **Settings > Capabilities** and turn on **Code execution and file creation**.
 3. Open **Customize > Skills** (or **Plugins**), click **+** or **Add**, and upload the ZIP.
 4. Start a new chat and type `/drwnnsm`.
@@ -41,5 +41,5 @@ Usage limits and available models depend on your own Claude plan. The menu pictu
 Fingerprint of the official file (SHA-256):
 
 ```
-9481bc65a119b7d7abfea1343a7c17ef43605b619ba1a0dc835ccfa53e96b117
+e681ab9a8700119c70728abd8b5b2ca69f9e9aee7e2048755321b0543d3b6b42
 ```
